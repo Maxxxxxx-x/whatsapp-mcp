@@ -32,3 +32,18 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+.swp
+
+.DS_Store
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+whatsapp.db
+whatsapp.db-messages
+
+/whatsapp-mcp
+/server
+
